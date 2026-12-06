@@ -198,6 +198,7 @@ export default function Footer({
           <div className="flex items-center gap-6">
             <Link href="/privacy" className="hover:text-white transition-colors">Chính Sách Bảo Mật</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Điều Khoản Dịch Vụ</Link>
+            <Link href="/data-deletion" className="hover:text-white transition-colors">Xóa Dữ Liệu</Link>
             <span className="font-mono text-[#52525B]">Made with Next.js 14 & Three.js</span>
           </div>
         </div>
