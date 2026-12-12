@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "download_url": "https://nguyenagency.online/updates/NguyenFlow-Setup.exe",
-  "sha256": "6a6d7faa855a7618bd208712135eb3dcae42563f72b6cb8d08967548704d536d",
+  "sha256": "9d2eeb6f10569383af0beee363ea48d54e70adf25ae0626095456ba834a1f8cb",
   "released_at": "12/12/2026",
-  "notes": "Bản cập nhật NguyenFlow v1.0.1:\n• Cổng thanh toán & kích hoạt Key VietQR tự động theo gói.\n• Trợ lý Mascot Hỗ trợ 24/7 Nguyen Agency.\n• Lọc sạch trích dẫn tên file ảnh (.jpg) khi AI viết bài."
+  "notes": "Bản cập nhật NguyenFlow v1.0.2:\n• Cổng thanh toán & kích hoạt Key VietQR tự động theo gói.\n• Trợ lý Mascot Hỗ trợ 24/7 Nguyen Agency.\n• Lọc sạch trích dẫn tên file ảnh (.jpg) khi AI viết bài."
 }
